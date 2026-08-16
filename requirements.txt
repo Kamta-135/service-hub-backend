@@ -5,5 +5,5 @@ pydantic>=2.9
 pyjwt>=2.9
 
 # Production (Turso) — uncomment when ready to deploy:
-# sqlalchemy-libsql
-# libsql-client
+sqlalchemy-libsql
+libsql-client
